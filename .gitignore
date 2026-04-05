@@ -1,0 +1,11 @@
+# high score data
+high_score.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# virtual environment
+venv/
+.env
